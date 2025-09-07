@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: 04-SB-Avoid-HardCode-App
+server:
+  port: 9090
+
+app:
+ message:
+  welcomeMsg: "Welcome to ashokit"
+  greetMsg: "Good Morning everyone"
